@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: caveat;
+    src: url('./assets/Fonts/Caveat-VariableFont_wght.ttf');
+}
+
+.custom-text{
+    font-family: caveat;
+    font-weight: 900;
+    font-size: 2rem;
+    color: #EE4E2E;
+}
